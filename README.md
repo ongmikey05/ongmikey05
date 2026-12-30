@@ -8,7 +8,7 @@ I turn messy data into something people can act on. I study Finance and Business
 
 My passion project. It pulls five data sources into one dashboard, scores my progress like an NBA 2K player and tells me what to do next. **[Try the demo](https://ongmikey05.github.io/central/)** or **[read how I designed it](https://github.com/ongmikey05/central)**.
 
-### [Skin Diary](https://github.com/ongmikey05/skin-diary)
+### [Skinseed](https://github.com/ongmikey05/skin-diary)
 
 A private skin tracking app for iPhone that works offline, with an AI chatbot that reads your entries and compares your photos. **[Try it](https://superb-gingersnap-1dc67b.netlify.app/)**.
 
